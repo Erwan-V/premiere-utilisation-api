@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+}
+
+body {
+  background-color: rgb(243, 252, 252);
+}
+
+.Texte {
+  background-color: rgb(131, 109, 109);
+  color: rgb(244, 247, 250);
+  font-family: Noto Sans;
+  text-align: center;
+  padding-bottom: 6px;
+
+  h1 {
+    margin-bottom: 30px;
+  }
+}
+
+button {
+  margin-left: 20px;
+  font-family: Zalando Sans Expanded;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  background-color: white;
+  color: black;
+  font-size: medium;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12%;
+  border-color: rgb(131, 109, 109);
+  padding: 10px;
+  cursor: pointer;
+}
+
+label {
+  font-family: Noto Sans;
+  margin-left: 20px;
+}
+
+canvas {
+  display: block;
+  margin: 20px auto;
+  align-items: center;
+  justify-content: center;
+}

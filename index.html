@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="Texte">
+      <h1>Bienvenue sur le site d'analyse de fichier</h1>
+      <h3 class="Texte">
+        Affiche ton graphique si dessous en téléchargeant ton fichier .CSV
+      </h3>
+    </div>
+    <header><div></div></header>
+    <div id="boutton">
+      <button id="téléchargement">Choisir un fichier</button>
+      <input type="file" id="fichierCSV" accept=".csv" hidden />
+    </div>
+
+    <label for="chartType">Choisir le type de graphique :</label>
+    <select id="chartType">
+      <option value="bar">Barres</option>
+      <option value="line">Lignes</option>
+      <option value="pie">Camembert</option>
+      <option value="doughnut">Donut</option>
+      <option value="polarArea">Polaire</option>
+      <option value="radar">Radar</option>
+    </select>
+    <canvas id="graphique" width="1200px" height="625px"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
